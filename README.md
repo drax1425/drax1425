@@ -40,4 +40,5 @@ Disponible para roles remotos de Full-Stack, Backend/Automation con Python o AI 
 - **Email:** [andresbarahona906@gmail.com](mailto:andresbarahona906@gmail.com)
 - **Portafolio:** [portafolio-jade-psi.vercel.app](https://portafolio-jade-psi.vercel.app)
 - **GitHub:** [github.com/drax1425](https://github.com/drax1425)
+- **LinkedIn:** [linkedin.com/in/andres-barahona-9a6120258](https://www.linkedin.com/in/andres-barahona-9a6120258/)
 - **Ubicación:** Villarrica, Chile — 100% Disponible Remoto
